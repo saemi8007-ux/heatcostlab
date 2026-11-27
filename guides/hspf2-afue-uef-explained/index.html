@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSPF2, AFUE, UEF and COP Explained in Dollars | HeatCostLab</title>
+<meta name="description" content="What each heating efficiency rating measures, how to convert it to fuel use, and why the rating is not the same as the running cost.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/guides/hspf2-afue-uef-explained/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeatCostLab">
+<meta property="og:title" content="HSPF2, AFUE, UEF and COP Explained in Dollars | HeatCostLab">
+<meta property="og:description" content="What each heating efficiency rating measures, how to convert it to fuel use, and why the rating is not the same as the running cost.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/guides/hspf2-afue-uef-explained/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HSPF2, AFUE, UEF and COP Explained in Dollars | HeatCostLab">
+<meta name="twitter:description" content="What each heating efficiency rating measures, how to convert it to fuel use, and why the rating is not the same as the running cost.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23c4501c%22/%3E%3Cpath%20d%3D%22M16%206c3%205%206%207%206%2011a6%206%200%201%201-12%200c0-2%201-3.5%202.5-5%20.3%201.6%201%202.4%202%202.8C15.2%2012.2%2016%209.4%2016%206z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "HSPF2, AFUE, UEF and COP Explained in Dollars", "description": "What each heating efficiency rating measures, how to convert it to fuel use, and why the rating is not the same as the running cost.", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}, "publisher": {"@type": "Organization", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://saemi8007-ux.github.io/heatcostlab/guides/hspf2-afue-uef-explained/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/heatcostlab/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://saemi8007-ux.github.io/heatcostlab/guides/"}, {"@type": "ListItem", "position": 3, "name": "HSPF2, AFUE, UEF and COP in dollars"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+      <span>HeatCostLab<small>heating cost lab</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/">Calculators</a><a href="../../states/">States</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">HSPF2, AFUE, UEF and COP in dollars</li></ol></nav></div>
+
+<section class="page-head">
+  <div class="wrap wrap--narrow">
+    <p class="hero__eyebrow">Efficiency</p>
+    <h1>HSPF2, AFUE, UEF and COP: what the ratings actually mean in dollars</h1>
+    <p class="page-head__lede">Four acronyms decide how much fuel a machine uses to deliver the same heat. None of them is a cost, and two of them are not even measured the same way.</p>
+    <p class="updated">Updated 2026-11-27 · HeatCostLab</p>
+  </div>
+</section>
+<div class="wrap wrap--narrow">
+  <div class="prose" style="margin-top: 8px;">
+<p>Efficiency ratings exist so you can compare equipment. They do not tell you what the equipment will cost to run — that requires your fuel prices. This guide connects the two.</p>
+
+<h2>AFUE: combustion equipment</h2>
+<p>Annual Fuel Utilization Efficiency is the share of the fuel's energy that becomes heat over a standard year of operation. A 95% AFUE furnace turns 95% of the gas it burns into heat; the rest goes up the flue.</p>
+<p>What it means in fuel: to deliver 1 MMBtu of heat, a 95% furnace needs 1.05 MMBtu of gas — about 10.5 therms. An 80% furnace needs 1.25 MMBtu, or 12.5 therms. The difference is 19% more gas for the same warmth, which at $1.48 a therm is about $3 per MMBtu.</p>
+<p>Note the shape of the efficiency curve: going from 80% to 90% saves 11% of fuel; going from 90% to 95% saves 5.6%. The first jump is worth more than the second, and both are small next to changing fuel.</p>
+
+<h2>HSPF2: heat pumps, in heating mode</h2>
+<p>Heating Seasonal Performance Factor 2 measures Btu of heat delivered per watt-hour of electricity over a heating season. Higher is better. Residential equipment now spans roughly 7.5 to 10.</p>
+<p>To turn HSPF2 into the COP that pairs with electricity prices, divide by 3.412 — the number of Btu in a watt-hour.</p>
+<div class="formula">COP = HSPF2 ÷ 3.412 &nbsp;&nbsp;·&nbsp;&nbsp; HSPF2 9 = COP 2.64</div>
+<p>A COP of 2.64 means one kilowatt-hour of electricity delivers 2.64 kWh of heat. That is the entire economic argument for heat pumps: resistance heat delivers 1.00, and a good heat pump delivers two to three.</p>
+<p>The caveat is that HSPF2 is a seasonal average from a laboratory test in a moderate climate. In a Minnesota January a standard heat pump may run below COP 2, and a cold-climate model maybe COP 2.2. That is why the calculator asks for a resistance backup share.</p>
+
+<h2>SEER2: heat pumps, in cooling mode</h2>
+<p>The cooling twin of HSPF2. If you are buying a heat pump that will also be your air conditioner, SEER2 decides your summer bill. Minimums vary by region; 14.3 SEER2 is a common baseline, and 16–20 is high efficiency.</p>
+
+<h2>UEF: water heaters</h2>
+<p>Uniform Energy Factor replaced the old Energy Factor in 2015 and measures how much of the fuel's energy ends up in the hot water, including standby loss from the tank. Electric resistance tanks sit near 0.9; gas tanks near 0.6; heat pump water heaters at 3.0 to 4.0 because they move heat rather than making it.</p>
+<p>The number is directly usable: divide the hot-water energy you need by UEF to get the fuel you buy. A household needing 12 MMBtu of hot water a year uses 4,000 kWh through a UEF 3.0 heat pump water heater and 13,300 kWh through a UEF 0.9 electric tank.</p>
+
+<h2>What the ratings do not capture</h2>
+<ul>
+  <li><strong>Installation quality.</strong> A high-efficiency furnace with undersized ductwork or a badly charged heat pump performs below its rating. Duct leakage in a typical U.S. house wastes 20–30% of the heat before it reaches a room.</li>
+  <li><strong>Sizing.</strong> An oversized furnace short-cycles, which lowers real efficiency and shortens life. A right-sized unit runs longer and steadier.</li>
+  <li><strong>Fuel price.</strong> A 98% propane furnace still costs more to run than a 90% gas furnace in most states, because propane costs more per MMBtu than the efficiency difference can recover.</li>
+  <li><strong>Lifetime cost.</strong> Two systems with identical ratings can differ by thousands over fifteen years because of maintenance and repair profiles.</li>
+</ul>
+
+<h2>The only comparison that matters</h2>
+<p>Convert everything to dollars per million Btu of delivered heat at your prices. That is exactly what the <a href="../../tools/fuel-cost-per-mmbtu/">MMBtu calculator</a> does, and it is the number to compare when a contractor quotes two systems with different ratings.</p>
+
+  </div>
+  
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+  <div class="prose" style="margin-bottom: 48px;">
+    <h2>Read next</h2>
+    <ul><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu across fuels</a></li><li><a href="../../tools/heat-pump-vs-furnace/">Heat pump vs furnace, 10 years</a></li><li><a href="../../tools/water-heater-cost/">Water heater operating costs</a></li></ul>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+        <span>HeatCostLab</span>
+      </a>
+      <p class="footer-about">Independent heating and appliance cost calculators for U.S. homes, built on EIA price data and NOAA climate normals. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/space-heater-cost/">Space heater cost per hour</a></li><li><a href="../../tools/heat-pump-vs-furnace/">Heat pump vs furnace</a></li><li><a href="../../tools/water-heater-cost/">Water heater cost</a></li><li><a href="../../tools/appliance-cost/">Appliance hourly cost</a></li><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HeatCostLab. Estimates, not quotes.</span>
+    <span>Data updated 2026-11-27 · Prices: U.S. EIA · Climate: NOAA</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

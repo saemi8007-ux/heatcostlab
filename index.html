@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HeatCostLab — heating, appliance and fuel cost calculators</title>
+<meta name="description" content="Compare heating costs at your state's real electricity, gas, propane and oil prices. Space heaters, heat pumps, furnaces, water heaters and appliances, with payback and break-even COP.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeatCostLab">
+<meta property="og:title" content="HeatCostLab — heating, appliance and fuel cost calculators">
+<meta property="og:description" content="Compare heating costs at your state's real electricity, gas, propane and oil prices. Space heaters, heat pumps, furnaces, water heaters and appliances, with payback and break-even COP.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="HeatCostLab — heating, appliance and fuel cost calculators">
+<meta name="twitter:description" content="Compare heating costs at your state's real electricity, gas, propane and oil prices. Space heaters, heat pumps, furnaces, water heaters and appliances, with payback and break-even COP.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23c4501c%22/%3E%3Cpath%20d%3D%22M16%206c3%205%206%207%206%2011a6%206%200%201%201-12%200c0-2%201-3.5%202.5-5%20.3%201.6%201%202.4%202%202.8C15.2%2012.2%2016%209.4%2016%206z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where does the data come from?", "acceptedAnswer": {"@type": "Answer", "text": "Electricity prices are the EIA's Electric Power Monthly, residential year-to-date average by state (Table 5.6.B), through September 2026. Natural gas is the EIA annual residential price by state. Propane and heating oil are the EIA Heating Oil and Propane Update, dated 11/23/26. Climate is NOAA's nClimDiv heating degree days, 1991–2020 normals. Every page prints the period so you can tell how current a number is."}}, {"@type": "Question", "name": "Are the results accurate enough to make a decision with?", "acceptedAnswer": {"@type": "Answer", "text": "They are accurate as estimates from state averages: good enough to rank options and spot a bad deal, not a substitute for a quote or a Manual J load calculation. The two biggest sources of error are your own rate (state averages hide a factor-of-two spread within a state) and your house's air-tightness."}}, {"@type": "Question", "name": "Is anything stored about me?", "acceptedAnswer": {"@type": "Answer", "text": "No accounts, no logins, and the calculators run entirely in your browser — the numbers you type are never sent to a server. See the privacy policy for the full picture, including what the ad and analytics services would see if they are enabled."}}, {"@type": "Question", "name": "Who pays for this?", "acceptedAnswer": {"@type": "Answer", "text": "Advertising, once the site qualifies. There are no affiliate links in calculator results and no sponsored rankings: the cheapest system is whichever one the arithmetic says it is."}}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="./">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+      <span>HeatCostLab<small>heating cost lab</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="./tools/" aria-current="page">Calculators</a><a href="./states/">States</a><a href="./guides/">Guides</a><a href="./methodology/">Method</a><a href="./about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+
+<section class="hero">
+  <div class="wrap">
+    <p class="hero__eyebrow">EIA data · NOAA climate · no sign-up</p>
+    <h1>What heating actually costs, at your state's rates</h1>
+    <p class="hero__lede">Most heating calculators use a national average and stop there. HeatCostLab starts from your state's electricity, gas, propane and heating oil prices, applies your climate, and compares the systems side by side — including the break-even efficiency your prices demand.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="./tools/heat-pump-vs-furnace/">Compare heat pump vs furnace</a>
+      <a class="btn btn--ghost" href="./tools/space-heater-cost/">Cost a space heater</a>
+    </div>
+
+    <div class="stat-strip">
+      <div><strong>18.19¢</strong><span>U.S. residential electricity, per kWh</span></div>
+      <div><strong>$1.48</strong><span>natural gas per therm ($15.34/Mcf)</span></div>
+      <div><strong>$2.81</strong><span>propane per gallon</span></div>
+      <div><strong>$5.47</strong><span>heating oil per gallon</span></div>
+      <div><strong>3.42</strong><span>break-even heat pump COP vs gas</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="calculators">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Five calculators, one data file</h2>
+      <span class="section__more">Rates through September 2026</span>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="./tools/space-heater-cost/">
+        <span class="tool-card__kicker">Running cost</span>
+        <h3>Space heater cost per hour</h3>
+        <p>Watts, hours and your kWh price, with the heat pump comparison built in.</p>
+        <span class="tool-card__more">Open calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="./tools/heat-pump-vs-furnace/">
+        <span class="tool-card__kicker">Big decision</span>
+        <h3>Heat pump vs furnace</h3>
+        <p>Five systems, ten years, your rates and your climate — with the break-even COP that decides it.</p>
+        <span class="tool-card__more">Open calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="./tools/water-heater-cost/">
+        <span class="tool-card__kicker">Second-biggest bill</span>
+        <h3>Water heater cost</h3>
+        <p>Heat pump, gas and electric tanks compared on annual and 10-year cost.</p>
+        <span class="tool-card__more">Open calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="./tools/appliance-cost/">
+        <span class="tool-card__kicker">Everyday load</span>
+        <h3>Appliance hourly cost</h3>
+        <p>Fifteen presets from a LED bulb to an EV charger, priced at your rate.</p>
+        <span class="tool-card__more">Open calculator &rarr;</span>
+      </a>
+      <a class="tool-card" href="./tools/fuel-cost-per-mmbtu/">
+        <span class="tool-card__kicker">Apples to apples</span>
+        <h3>Cost per MMBtu</h3>
+        <p>One number that compares every fuel, including heat pump COP.</p>
+        <span class="tool-card__more">Open calculator &rarr;</span>
+      </a></div>
+  </div>
+</section>
+
+
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>The same house, six states</h2>
+      <a class="section__more" href="./states/">All 51 states &rarr;</a>
+    </div>
+    <p style="max-width: 68ch; color: var(--muted); margin-top: -8px;">A 2,000 ft² house with average insulation, heated by each system at that state's average prices. The cheapest option changes with the state, and so does the size of the gap.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">State</th><th scope="col">Electricity</th><th scope="col">Gas/therm</th><th scope="col">Heat pump /yr</th><th scope="col">Gas furnace /yr</th><th scope="col">Oil /yr</th><th scope="col">Cheapest to run</th></tr></thead><tbody><tr><th scope="row"><a href="./states/maine/">Maine</a></th><td>30.33¢</td><td>$1.83</td><td>$3,896</td><td>$1,912</td><td>$4,596</td><td>Natural gas furnace</td></tr><tr><th scope="row"><a href="./states/massachusetts/">Massachusetts</a></th><td>30.27¢</td><td>$2.42</td><td>$2,873</td><td>$1,869</td><td>$3,436</td><td>Natural gas furnace</td></tr><tr><th scope="row"><a href="./states/washington/">Washington</a></th><td>14.47¢</td><td>$1.70</td><td>$1,442</td><td>$1,380</td><td>$3,579</td><td>Natural gas furnace</td></tr><tr><th scope="row"><a href="./states/minnesota/">Minnesota</a></th><td>16.54¢</td><td>$1.06</td><td>$2,192</td><td>$1,143</td><td>$4,469</td><td>Natural gas furnace</td></tr><tr><th scope="row"><a href="./states/texas/">Texas</a></th><td>16.01¢</td><td>$1.88</td><td>$533</td><td>$508</td><td>$1,196</td><td>Natural gas furnace</td></tr><tr><th scope="row"><a href="./states/florida/">Florida</a></th><td>15.25¢</td><td>$2.46</td><td>$209</td><td>$274</td><td>$491</td><td>Air-source heat pump</td></tr></tbody></table></div>
+    <p class="table-note">Heat pump: HSPF2 9, 10% resistance backup. Gas 95% AFUE, oil 85% AFUE. Fuel only — installed cost and rebates are in the <a href="./tools/heat-pump-vs-furnace/">ten-year calculator</a>. A gas price is shown for every state because EIA publishes one, but gas service is not available everywhere: few Maine homes have a connection, which is why that state's page compares against heating oil.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Why this one is different</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>State prices, not national averages</h3>
+        <p>Fifty-one jurisdictions of residential electricity, gas, propane and heating oil prices from the EIA, with the reference period and release date printed on every page. Pick a state and every field fills in.</p>
+      </div>
+      <div class="card">
+        <h3>Climate is part of the math</h3>
+        <p>Heating degree days from NOAA's 1991–2020 normals decide how much heat a house in that state needs. A Minnesota winter is four times the heating load of a Florida one, and the calculators treat it that way.</p>
+      </div>
+      <div class="card">
+        <h3>Payback, not just running cost</h3>
+        <p>Equipment cost, rebates, maintenance and fuel price escalation are all in the ten-year total, so a heat pump that saves $200 a year on a $5,500 premium shows up as the 27-year payback it is.</p>
+      </div>
+      <div class="card">
+        <h3>Show your work</h3>
+        <p>Every formula is on the <a href="./methodology/">methodology page</a> with its source. Nothing is proprietary, nothing is behind a form, and the whole site works without JavaScript for the tables.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Guides</h2>
+      <a class="section__more" href="./guides/">All guides &rarr;</a>
+    </div>
+    <div class="card-grid">
+      <a class="tool-card" href="./guides/heat-pump-break-even-cop/">
+        <span class="tool-card__kicker">The core number</span>
+        <h3>Break-even COP</h3>
+        <p>One division tells you whether a heat pump can beat your furnace, before anyone quotes a price.</p>
+      </a>
+      <a class="tool-card" href="./guides/how-to-read-your-electric-rate/">
+        <span class="tool-card__kicker">Basics</span>
+        <h3>Find your real electricity rate</h3>
+        <p>Flat, tiered and time-of-use rates, and the two-minute way to pull the marginal number off a bill.</p>
+      </a>
+      <a class="tool-card" href="./guides/heating-incentives-2026/">
+        <span class="tool-card__kicker">Money</span>
+        <h3>Incentives in 2026</h3>
+        <p>The 30% federal credit ended for 2026 installs, and the state rebate rules changed in September.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Straight answers</h2>
+    <div class="faq"><details><summary>Where does the data come from?</summary><div><p>Electricity prices are the EIA's Electric Power Monthly, residential year-to-date average by state (Table 5.6.B), through September 2026. Natural gas is the EIA annual residential price by state. Propane and heating oil are the EIA Heating Oil and Propane Update, dated 11/23/26. Climate is NOAA's nClimDiv heating degree days, 1991–2020 normals. Every page prints the period so you can tell how current a number is.</p></div></details><details><summary>Are the results accurate enough to make a decision with?</summary><div><p>They are accurate as estimates from state averages: good enough to rank options and spot a bad deal, not a substitute for a quote or a Manual J load calculation. The two biggest sources of error are your own rate (state averages hide a factor-of-two spread within a state) and your house's air-tightness.</p></div></details><details><summary>Is anything stored about me?</summary><div><p>No accounts, no logins, and the calculators run entirely in your browser — the numbers you type are never sent to a server. See the <a href="./privacy/">privacy policy</a> for the full picture, including what the ad and analytics services would see if they are enabled.</p></div></details><details><summary>Who pays for this?</summary><div><p>Advertising, once the site qualifies. There are no affiliate links in calculator results and no sponsored rankings: the cheapest system is whichever one the arithmetic says it is.</p></div></details></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="./" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+        <span>HeatCostLab</span>
+      </a>
+      <p class="footer-about">Independent heating and appliance cost calculators for U.S. homes, built on EIA price data and NOAA climate normals. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="./tools/space-heater-cost/">Space heater cost per hour</a></li><li><a href="./tools/heat-pump-vs-furnace/">Heat pump vs furnace</a></li><li><a href="./tools/water-heater-cost/">Water heater cost</a></li><li><a href="./tools/appliance-cost/">Appliance hourly cost</a></li><li><a href="./tools/fuel-cost-per-mmbtu/">Cost per MMBtu</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="./states/">Rates by state</a></li>
+        <li><a href="./methodology/">Method and sources</a></li>
+        <li><a href="./guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="./about/">About</a></li>
+        <li><a href="./contact/">Contact</a></li>
+        <li><a href="./privacy/">Privacy policy</a></li>
+        <li><a href="./terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HeatCostLab. Estimates, not quotes.</span>
+    <span>Data updated 2026-11-27 · Prices: U.S. EIA · Climate: NOAA</span>
+  </div>
+</footer>
+<script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

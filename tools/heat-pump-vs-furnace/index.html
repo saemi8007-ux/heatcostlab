@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Pump vs Furnace: 10-Year Cost Calculator (2026) | HeatCostLab</title>
+<meta name="description" content="Compare a heat pump with gas, propane, oil and electric resistance using your state's rates, your climate and your quotes. Annual cost, 10-year total, payback and break-even COP.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/tools/heat-pump-vs-furnace/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeatCostLab">
+<meta property="og:title" content="Heat Pump vs Furnace: 10-Year Cost Calculator (2026) | HeatCostLab">
+<meta property="og:description" content="Compare a heat pump with gas, propane, oil and electric resistance using your state's rates, your climate and your quotes. Annual cost, 10-year total, payback and break-even COP.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/tools/heat-pump-vs-furnace/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Heat Pump vs Furnace: 10-Year Cost Calculator (2026) | HeatCostLab">
+<meta name="twitter:description" content="Compare a heat pump with gas, propane, oil and electric resistance using your state's rates, your climate and your quotes. Annual cost, 10-year total, payback and break-even COP.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23c4501c%22/%3E%3Cpath%20d%3D%22M16%206c3%205%206%207%206%2011a6%206%200%201%201-12%200c0-2%201-3.5%202.5-5%20.3%201.6%201%202.4%202%202.8C15.2%2012.2%2016%209.4%2016%206z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Heat Pump vs Furnace: 10-Year Cost Calculator (2026)", "url": "https://saemi8007-ux.github.io/heatcostlab/tools/heat-pump-vs-furnace/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Compare a heat pump with gas, propane, oil and electric resistance using your state's rates, your climate and your quotes. Annual cost, 10-year total, payback and break-even COP.", "isAccessibleForFree": true}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is a heat pump cheaper than a gas furnace?", "acceptedAnswer": {"@type": "Answer", "text": "On running cost, usually not at average U.S. gas prices — a 95% furnace needs about $15.60 of gas per MMBtu delivered, while a heat pump at COP 2.6 needs about $20.50 of electricity. A heat pump wins where electricity is cheap relative to gas, where the alternative is propane or oil, or where the heat pump also replaces an aging air conditioner."}}, {"@type": "Question", "name": "What HSPF2 do I need for it to make sense?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the seasonal COP (HSPF2 ÷ 3.412) with the break-even COP the calculator reports for your prices. At 18¢ electricity and $1.48 gas, break-even is about 3.4 — higher than most units deliver. At 18¢ electricity and $3.00 propane, break-even drops to about 2.6, which a good cold-climate unit reaches."}}, {"@type": "Question", "name": "Should I compare ten years or the life of the equipment?", "acceptedAnswer": {"@type": "Answer", "text": "Ten years is the honest common ground: it is longer than a typical furnace warranty period and shorter than a heat pump's service life, so neither system gets a free tail of years. If you plan to stay longer, raise the years field; the ranking rarely changes, but the gap widens."}}, {"@type": "Question", "name": "Do federal tax credits still apply?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 25C credit ended for equipment placed in service after December 31, 2025, and the 25D residential clean energy credit ended for spending after that date. State and utility rebates still exist in many places; enter whatever your contractor can confirm as a line-item rebate."}}, {"@type": "Question", "name": "Why does the calculator ask for heating degree days?", "acceptedAnswer": {"@type": "Answer", "text": "Degree days measure how much heating your climate demands. Two identical houses, one in Minneapolis and one in Houston, differ by a factor of four in annual heat, which changes every fuel number in the table. Picking a state fills in the NOAA 1991–2020 normal for that state."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/heatcostlab/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://saemi8007-ux.github.io/heatcostlab/tools/"}, {"@type": "ListItem", "position": 3, "name": "Heat pump vs furnace"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+      <span>HeatCostLab<small>heating cost lab</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/" aria-current="page">Calculators</a><a href="../../states/">States</a><a href="../../guides/">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../tools/">Calculators</a></li><li aria-current="page">Heat pump vs furnace</li></ol></nav></div>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Heat pump vs furnace: 10-year cost calculator</h1>
+    <p class="page-head__lede">Running cost alone rarely decides it. Enter your state, your home and your installed quotes to see annual cost, ten-year total and payback for a heat pump against gas, propane, oil or electric resistance — with the break-even COP your prices imply.</p>
+    <p class="updated">EIA residential prices, September 2026 · NOAA heating degree days</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="calc-layout">
+    <div class="panel">
+      <div class="panel__head">
+        <h2>Your house and your prices</h2>
+        <p>Defaults are the U.S. average: a 2,000 ft² home with average insulation in a 4,500 HDD climate.</p>
+      </div>
+      <form class="calc" data-calculator="heat-pump" novalidate>
+        
+      <div class="field">
+        <label class="field__label" for="state-select">State — fills in average rates</label>
+        <div class="input-wrap">
+          <select id="state-select" data-role="state" data-default-state="US"><option value="">Choose a state…</option><option value="US" selected>U.S. average</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select>
+        </div>
+      </div>
+      <p class="state-note" data-role="state-note">Pick a state to load its EIA average electricity and gas price, propane and heating oil where EIA publishes them, and NOAA heating degree days. Every number stays editable.</p>
+
+        <fieldset class="calc__group">
+          <legend class="calc__legend">Home</legend>
+          
+      <div class="field">
+        <label class="field__label" for="f-sqft">Heated floor area</label>
+        <div class="input-wrap">
+          <input type="number" id="f-sqft" data-field="sqft" value="2000"
+                 step="50" min="0" inputmode="decimal" >
+          <span class="unit">ft²</span>
+        </div>
+      </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-envelope">Envelope</label>
+        <div class="input-wrap">
+          <select id="f-envelope" data-field="envelope" ><option value="0.3">Tight — new build, well sealed</option><option value="0.4" selected>Average — most existing homes</option><option value="0.55">Leaky — old windows, little insulation</option></select>
+        </div>
+      </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-hdd">Heating degree days<span>climate</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-hdd" data-field="hdd" value="4500"
+                 step="50" min="0" inputmode="decimal" >
+          <span class="unit">HDD</span>
+        </div>
+      </div>
+        </fieldset>
+
+        <fieldset class="calc__group">
+          <legend class="calc__legend">Fuel prices</legend>
+          
+      <div class="field">
+        <label class="field__label" for="f-electricity-cents">Electricity</label>
+        <div class="input-wrap">
+          <input type="number" id="f-electricity-cents" data-field="electricity-cents" value="18.19"
+                 step="0.01" min="0" inputmode="decimal" >
+          <span class="unit">¢/kWh</span>
+        </div>
+      </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-gas-therm">Natural gas<span>$/Mcf ÷ 10.36</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-gas-therm" data-field="gas-therm" value="1.48"
+                 step="0.01" min="0" inputmode="decimal" >
+          <span class="unit">$/therm</span>
+        </div>
+      </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-propane-gal">Propane</label>
+        <div class="input-wrap">
+          <input type="number" id="f-propane-gal" data-field="propane-gal" value="2.81"
+                 step="0.01" min="0" inputmode="decimal" >
+          <span class="unit">$/gal</span>
+        </div>
+      </div>
+          
+      <div class="field">
+        <label class="field__label" for="f-oil-gal">Heating oil</label>
+        <div class="input-wrap">
+          <input type="number" id="f-oil-gal" data-field="oil-gal" value="5.47"
+                 step="0.01" min="0" inputmode="decimal" >
+          <span class="unit">$/gal</span>
+        </div>
+      </div>
+        </fieldset>
+
+        <details class="advanced">
+          <summary>Equipment, rebates and efficiency</summary>
+          <div>
+            <p class="state-note">Installed cost after any local rebate. Efficiency: HSPF2 for the heat pump, AFUE % for combustion equipment.</p>
+            <div class="table-wrap">
+              <table class="sys-table">
+                <thead><tr><th>System</th><th>Eff.</th><th>Install $</th><th>Rebate $</th></tr></thead>
+                <tbody>
+          <tr>
+            <td>Air-source heat pump</td>
+            <td><input type="number" data-sys="heatpump" data-attr="efficiency" value="9.0" step="0.1" min="1" aria-label="Air-source heat pump efficiency (HSPF2)"></td>
+            <td><input type="number" data-sys="heatpump" data-attr="install" value="13000" step="100" min="0" aria-label="Air-source heat pump installed cost"></td>
+            <td><input type="number" data-sys="heatpump" data-attr="rebate" value="0" step="50" min="0" aria-label="Air-source heat pump rebate"></td>
+          </tr>
+          <tr>
+            <td>Natural gas furnace</td>
+            <td><input type="number" data-sys="gas" data-attr="efficiency" value="95" step="1" min="1" aria-label="Natural gas furnace efficiency (%)"></td>
+            <td><input type="number" data-sys="gas" data-attr="install" value="7500" step="100" min="0" aria-label="Natural gas furnace installed cost"></td>
+            <td><input type="number" data-sys="gas" data-attr="rebate" value="0" step="50" min="0" aria-label="Natural gas furnace rebate"></td>
+          </tr>
+          <tr>
+            <td>Propane furnace</td>
+            <td><input type="number" data-sys="propane" data-attr="efficiency" value="90" step="1" min="1" aria-label="Propane furnace efficiency (%)"></td>
+            <td><input type="number" data-sys="propane" data-attr="install" value="7500" step="100" min="0" aria-label="Propane furnace installed cost"></td>
+            <td><input type="number" data-sys="propane" data-attr="rebate" value="0" step="50" min="0" aria-label="Propane furnace rebate"></td>
+          </tr>
+          <tr>
+            <td>Oil furnace or boiler</td>
+            <td><input type="number" data-sys="oil" data-attr="efficiency" value="85" step="1" min="1" aria-label="Oil furnace or boiler efficiency (%)"></td>
+            <td><input type="number" data-sys="oil" data-attr="install" value="8500" step="100" min="0" aria-label="Oil furnace or boiler installed cost"></td>
+            <td><input type="number" data-sys="oil" data-attr="rebate" value="0" step="50" min="0" aria-label="Oil furnace or boiler rebate"></td>
+          </tr>
+          <tr>
+            <td>Electric resistance (baseboard)</td>
+            <td><input type="number" data-sys="resist" data-attr="efficiency" value="100" step="1" min="1" aria-label="Electric resistance (baseboard) efficiency (%)"></td>
+            <td><input type="number" data-sys="resist" data-attr="install" value="1500" step="100" min="0" aria-label="Electric resistance (baseboard) installed cost"></td>
+            <td><input type="number" data-sys="resist" data-attr="rebate" value="0" step="50" min="0" aria-label="Electric resistance (baseboard) rebate"></td>
+          </tr></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="advanced">
+          <summary>Model assumptions</summary>
+          <div>
+            
+      <div class="field">
+        <label class="field__label" for="f-backup">Heat pump resistance backup<span>share of heat from strips</span></label>
+        <div class="input-wrap">
+          <input type="number" id="f-backup" data-field="backup" value="10"
+                 step="5" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-gain">Internal gain factor</label>
+        <div class="input-wrap">
+          <input type="number" id="f-gain" data-field="gain" value="60"
+                 step="5" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-escalation">Annual fuel price rise</label>
+        <div class="input-wrap">
+          <input type="number" id="f-escalation" data-field="escalation" value="3"
+                 step="0.5" min="0" inputmode="decimal" >
+          <span class="unit">%</span>
+        </div>
+      </div>
+            
+      <div class="field">
+        <label class="field__label" for="f-years">Years to compare</label>
+        <div class="input-wrap">
+          <input type="number" id="f-years" data-field="years" value="10"
+                 step="1" min="0" inputmode="decimal" >
+          <span class="unit">years</span>
+        </div>
+      </div>
+          </div>
+        </details>
+
+        <fieldset class="calc__group">
+          <legend class="calc__legend">Compare against</legend>
+          <div class="chips"><label class="chip"><input type="radio" name="baseline" data-field="baseline" value="gas" checked>Gas furnace</label><label class="chip"><input type="radio" name="baseline" data-field="baseline" value="heatpump">Heat pump</label><label class="chip"><input type="radio" name="baseline" data-field="baseline" value="oil">Oil</label><label class="chip"><input type="radio" name="baseline" data-field="baseline" value="propane">Propane</label><label class="chip"><input type="radio" name="baseline" data-field="baseline" value="resist">Baseboard</label></div>
+        </fieldset>
+
+        <div class="calc__actions">
+          <button type="reset" class="btn btn--ghost btn--small">Reset</button>
+          <span class="state-note">Results update as you type.</span>
+        </div>
+      </form>
+    </div>
+
+    <div class="panel">
+      <div class="panel__head">
+        <h2>Ten-year comparison</h2>
+      </div>
+      <div class="results" data-results="heat-pump" aria-live="polite"></div>
+    </div>
+  </div>
+
+  
+      <!-- AdSense slot (below-tool). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="below-tool" aria-hidden="true"></div>
+
+  <div class="prose" style="margin: 32px 0 48px;">
+    <h2>How the model works</h2>
+    <p>Three steps, each shown so you can replace any of them with your own numbers.</p>
+    <ol>
+      <li><strong>How much heat the house needs.</strong> Heating degree days from NOAA, multiplied by 24 hours, multiplied by the home's heat-loss rate (floor area × an envelope factor), then reduced by a gain factor for internal and solar heat. At the defaults — 2,000 ft², average envelope, 4,500 HDD — that is about 52 MMBtu of delivered heat a year.</li>
+      <li><strong>How much fuel that takes.</strong> A 95% AFUE furnace needs 10.53 therms for every MMBtu delivered. A heat pump at HSPF2 9 runs at a seasonal COP of 2.64, so it needs about 111 kWh per MMBtu, plus whatever share of resistance backup you allow.</li>
+      <li><strong>What that costs over ten years.</strong> Fuel cost each year, rising with the escalation rate, plus maintenance, plus installed cost minus rebate.</li>
+    </ol>
+
+    <h2>The national picture, at national prices</h2>
+    <p>2,000 ft², average envelope, 4,500 HDD, 10% resistance backup for the heat pump, fuel prices rising 3% a year:</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">System</th><th scope="col">Efficiency</th><th scope="col">Fuel cost/yr</th><th scope="col">10-year total</th><th scope="col">CO₂</th></tr></thead><tbody><tr><th scope="row">Air-source heat pump</th><td>9.0 HSPF2</td><td>$1,219</td><td>$28,978</td><td>2.8 t</td></tr><tr><th scope="row">Natural gas furnace</th><td>95%</td><td>$808</td><td>$18,263</td><td>3.2 t</td></tr><tr><th scope="row">Propane furnace</th><td>90%</td><td>$1,771</td><td>$29,600</td><td>4.0 t</td></tr><tr><th scope="row">Oil furnace or boiler</th><td>85%</td><td>$2,408</td><td>$38,603</td><td>4.9 t</td></tr><tr><th scope="row">Electric resistance (baseboard)</th><td>100%</td><td>$2,764</td><td>$33,683</td><td>6.5 t</td></tr></tbody></table></div>
+    <p class="table-note">Ten-year totals include installed equipment (heat pump $13,000; gas and propane furnace $7,500; oil $8,500; baseboard $1,500) and yearly maintenance. CO₂ uses the U.S. average grid factor, so a cleaner grid improves the heat pump column.</p>
+    <p>At average U.S. prices a 95% gas furnace still beats a heat pump on running cost: $808 a year against $1,219. The heat pump needs a seasonal COP of <strong>3.42</strong> to break even at these prices, and efficient cold-climate units average closer to 2.64 across a heating season. Where gas is expensive or absent — New England, the Upper Midwest's propane country, anywhere heating oil is the norm — the same calculator flips.</p>
+
+    <h2>Three things the annual number hides</h2>
+    <h3>1. A heat pump also replaces your air conditioner</h3>
+    <p>Comparing a heat pump to a furnace alone understates it. If the AC is near the end of its life, the fair comparison is a heat pump against a furnace plus a new AC — a difference of $5,000 or more in the heat pump's favor. Toggle the installed costs in the advanced panel to run that case.</p>
+    <h3>2. Cold-climate performance is not the rated number</h3>
+    <p>HSPF2 is a seasonal rating from a standard test, not a promise for your January. Below about 25°F a standard heat pump loses capacity and leans on resistance backup; a cold-climate model keeps working to lower temperatures. That is what the backup share models. In a 7,000 HDD climate, 20% is a more honest assumption for a standard unit than 10%.</p>
+    <h3>3. Rates are averages, and your bill is not</h3>
+    <p>EIA state averages cover every residential customer in the state. If your utility has a fixed monthly charge, tiered blocks or time-of-use pricing, the marginal price for heating is what matters. Read the per-kWh figure off your own bill and enter it.</p>
+
+    
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+
+    <h2>Questions we get</h2>
+    <div class="faq"><details><summary>Is a heat pump cheaper than a gas furnace?</summary><div><p>On running cost, usually not at average U.S. gas prices — a 95% furnace needs about $15.60 of gas per MMBtu delivered, while a heat pump at COP 2.6 needs about $20.50 of electricity. A heat pump wins where electricity is cheap relative to gas, where the alternative is propane or oil, or where the heat pump also replaces an aging air conditioner.</p></div></details><details><summary>What HSPF2 do I need for it to make sense?</summary><div><p>Compare the seasonal COP (HSPF2 ÷ 3.412) with the break-even COP the calculator reports for your prices. At 18¢ electricity and $1.48 gas, break-even is about 3.4 — higher than most units deliver. At 18¢ electricity and $3.00 propane, break-even drops to about 2.6, which a good cold-climate unit reaches.</p></div></details><details><summary>Should I compare ten years or the life of the equipment?</summary><div><p>Ten years is the honest common ground: it is longer than a typical furnace warranty period and shorter than a heat pump's service life, so neither system gets a free tail of years. If you plan to stay longer, raise the years field; the ranking rarely changes, but the gap widens.</p></div></details><details><summary>Do federal tax credits still apply?</summary><div><p>No. The 25C credit ended for equipment placed in service after December 31, 2025, and the 25D residential clean energy credit ended for spending after that date. State and utility rebates still exist in many places; enter whatever your contractor can confirm as a line-item rebate.</p></div></details><details><summary>Why does the calculator ask for heating degree days?</summary><div><p>Degree days measure how much heating your climate demands. Two identical houses, one in Minneapolis and one in Houston, differ by a factor of four in annual heat, which changes every fuel number in the table. Picking a state fills in the NOAA 1991–2020 normal for that state.</p></div></details></div>
+
+    <h2>Keep going</h2>
+    <ul class="inline-list"><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu across every fuel</a></li><li><a href="../../tools/water-heater-cost/">Water heater: heat pump vs gas vs electric</a></li><li><a href="../../guides/heat-pump-break-even-cop/">Guide: break-even COP</a></li><li><a href="../../guides/hspf2-afue-uef-explained/">Guide: HSPF2, AFUE and UEF</a></li><li><a href="../../states/">State rate pages</a></li></ul>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+        <span>HeatCostLab</span>
+      </a>
+      <p class="footer-about">Independent heating and appliance cost calculators for U.S. homes, built on EIA price data and NOAA climate normals. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/space-heater-cost/">Space heater cost per hour</a></li><li><a href="../../tools/heat-pump-vs-furnace/">Heat pump vs furnace</a></li><li><a href="../../tools/water-heater-cost/">Water heater cost</a></li><li><a href="../../tools/appliance-cost/">Appliance hourly cost</a></li><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HeatCostLab. Estimates, not quotes.</span>
+    <span>Data updated 2026-11-27 · Prices: U.S. EIA · Climate: NOAA</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

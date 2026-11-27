@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat Pump Break-Even COP: The One Number That Decides It | HeatCostLab</title>
+<meta name="description" content="The break-even COP formula, a worked example at national prices, and the break-even figure for twelve states with different electricity and gas costs.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/guides/heat-pump-break-even-cop/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeatCostLab">
+<meta property="og:title" content="Heat Pump Break-Even COP: The One Number That Decides It | HeatCostLab">
+<meta property="og:description" content="The break-even COP formula, a worked example at national prices, and the break-even figure for twelve states with different electricity and gas costs.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/guides/heat-pump-break-even-cop/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Heat Pump Break-Even COP: The One Number That Decides It | HeatCostLab">
+<meta name="twitter:description" content="The break-even COP formula, a worked example at national prices, and the break-even figure for twelve states with different electricity and gas costs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23c4501c%22/%3E%3Cpath%20d%3D%22M16%206c3%205%206%207%206%2011a6%206%200%201%201-12%200c0-2%201-3.5%202.5-5%20.3%201.6%201%202.4%202%202.8C15.2%2012.2%2016%209.4%2016%206z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Heat Pump Break-Even COP: The One Number That Decides It", "description": "The break-even COP formula, a worked example at national prices, and the break-even figure for twelve states with different electricity and gas costs.", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "Organization", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}, "publisher": {"@type": "Organization", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://saemi8007-ux.github.io/heatcostlab/guides/heat-pump-break-even-cop/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/heatcostlab/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://saemi8007-ux.github.io/heatcostlab/guides/"}, {"@type": "ListItem", "position": 3, "name": "Break-even COP: the heat pump efficiency your prices demand"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+      <span>HeatCostLab<small>heating cost lab</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../../tools/">Calculators</a><a href="../../states/">States</a><a href="../../guides/" aria-current="page">Guides</a><a href="../../methodology/">Method</a><a href="../../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../guides/">Guides</a></li><li aria-current="page">Break-even COP: the heat pump efficiency your prices demand</li></ol></nav></div>
+
+<section class="page-head">
+  <div class="wrap wrap--narrow">
+    <p class="hero__eyebrow">The core number</p>
+    <h1>Break-even COP: the heat pump efficiency your fuel prices demand</h1>
+    <p class="page-head__lede">One division tells you whether a heat pump can beat a furnace in your house, before anyone quotes you a price.</p>
+    <p class="updated">Updated 2026-11-27 · HeatCostLab</p>
+  </div>
+</section>
+<div class="wrap wrap--narrow">
+  <div class="prose" style="margin-top: 8px;">
+<p>Every heat pump question reduces to a single comparison. A heat pump buys heat at a certain number of dollars per million Btu; so does a furnace. Set the two equal and solve for the efficiency the heat pump needs. That is the break-even COP.</p>
+
+<h2>The formula</h2>
+<div class="formula">break-even COP = 293.07 × electricity price ($/kWh) ÷ furnace cost ($/MMBtu delivered)</div>
+<p>The 293.07 is the number of kilowatt-hours in a million Btu (1,000,000 ÷ 3,412). It converts the price of electricity into the price of a million Btu of resistance heat, which is then divided by the efficiency the heat pump must achieve to match the furnace.</p>
+<p>Furnace cost per delivered MMBtu, in turn, is:</p>
+<div class="formula">gas: 10 ÷ AFUE × $/therm &nbsp;&nbsp;·&nbsp;&nbsp; propane: 10.93 ÷ AFUE × $/gal &nbsp;&nbsp;·&nbsp;&nbsp; oil: 7.22 ÷ AFUE × $/gal</div>
+
+<h2>A worked example</h2>
+<p>Take average U.S. prices: 18.19¢ electricity, $1.48 per therm gas, 95% AFUE furnace.</p>
+<p>Gas costs <code>10 ÷ 0.95 × 1.4807 = $15.59</code> per MMBtu delivered. Electricity at 18.19¢ is <code>293.07 × 0.1819 = $53.31</code> per MMBtu of resistance heat. Divide: <code>53.31 ÷ 15.59 = 3.42</code>.</p>
+<p>So at average prices a heat pump has to average a seasonal COP of <strong>3.42</strong> to match a 95% gas furnace — above the roughly 2.6 that a good unit delivers across a heating season. The same calculation against heating oil at $5.47 a gallon and 85% AFUE gives a break-even of about 1.45, which every heat pump clears.</p>
+
+<h2>The same number, state by state</h2>
+<p>Electricity prices and gas prices move independently, so the break-even COP is different in every state. There is no national answer.</p>
+<div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">State</th><th scope="col">Elec. ¢/kWh</th><th scope="col">Gas /therm</th><th scope="col">Break-even vs gas</th><th scope="col">Oil /gal</th><th scope="col">Break-even vs oil</th></tr></thead><tbody><tr><th scope="row"><a href="../../states/maine/">Maine</a></th><td>30.33¢</td><td>$1.83</td><td><strong>4.62</strong></td><td>$5.45</td><td><strong>1.92</strong></td></tr><tr><th scope="row"><a href="../../states/massachusetts/">Massachusetts</a></th><td>30.27¢</td><td>$2.42</td><td><strong>3.48</strong></td><td>$5.51</td><td><strong>1.90</strong></td></tr><tr><th scope="row"><a href="../../states/new-york/">New York</a></th><td>29.17¢</td><td>$1.70</td><td><strong>4.79</strong></td><td>$5.73</td><td><strong>1.76</strong></td></tr><tr><th scope="row"><a href="../../states/california/">California</a></th><td>32.35¢</td><td>$2.12</td><td><strong>4.24</strong></td><td>—</td><td>—</td></tr><tr><th scope="row"><a href="../../states/texas/">Texas</a></th><td>16.01¢</td><td>$1.88</td><td><strong>2.38</strong></td><td>—</td><td>—</td></tr><tr><th scope="row"><a href="../../states/pennsylvania/">Pennsylvania</a></th><td>21.24¢</td><td>$1.45</td><td><strong>4.07</strong></td><td>$5.25</td><td><strong>1.40</strong></td></tr><tr><th scope="row"><a href="../../states/ohio/">Ohio</a></th><td>18.84¢</td><td>$1.34</td><td><strong>3.92</strong></td><td>$5.16</td><td><strong>1.26</strong></td></tr><tr><th scope="row"><a href="../../states/michigan/">Michigan</a></th><td>21.88¢</td><td>$1.05</td><td><strong>5.78</strong></td><td>$4.95</td><td><strong>1.52</strong></td></tr><tr><th scope="row"><a href="../../states/minnesota/">Minnesota</a></th><td>16.54¢</td><td>$1.06</td><td><strong>4.34</strong></td><td>$5.13</td><td><strong>1.11</strong></td></tr><tr><th scope="row"><a href="../../states/washington/">Washington</a></th><td>14.47¢</td><td>$1.70</td><td><strong>2.37</strong></td><td>—</td><td>—</td></tr><tr><th scope="row"><a href="../../states/illinois/">Illinois</a></th><td>19.22¢</td><td>$1.09</td><td><strong>4.93</strong></td><td>—</td><td>—</td></tr><tr><th scope="row"><a href="../../states/florida/">Florida</a></th><td>15.25¢</td><td>$2.46</td><td><strong>1.73</strong></td><td>—</td><td>—</td></tr></tbody></table></div>
+<p class="table-note">Computed from EIA state averages in this site's data file; furnace efficiency 95% AFUE gas, 85% AFUE oil. A typical unit averages COP 2.64 (HSPF2 9 ÷ 3.412) before cold-weather derating, so wherever the break-even is above 2.64 the furnace wins on running cost. A dash means EIA publishes no residential heating oil price for that state.</p>
+
+<h2>How to use it</h2>
+<ol>
+  <li><strong>If your break-even is below about 2.4</strong>, almost any heat pump wins on running cost. Buy on quality and installation, not on the last decimal of HSPF2.</li>
+  <li><strong>If it is between 2.4 and 3.0</strong>, efficiency and climate matter. Choose a cold-climate unit, seal the house, and expect the heat pump to win in mild weather and lose in a cold snap.</li>
+  <li><strong>If it is above 3.0</strong>, running cost favours the furnace. A heat pump can still be the right purchase if the air conditioner also needs replacing, if the alternative fuel is propane or oil, or if you value the emissions reduction.</li>
+</ol>
+
+<h2>Three things the formula leaves out</h2>
+<p><strong>Backup heat.</strong> If 20% of your heat comes from resistance strips at COP 1, the effective COP is lower than the rated one. The calculator models this; the formula above does not.</p>
+<p><strong>Fixed charges.</strong> Both fuels carry monthly fixed charges that do not scale with use. In a small house they can dominate the comparison.</p>
+<p><strong>Equipment cost.</strong> Break-even COP says nothing about payback. A heat pump that wins on running cost by $200 a year against a $5,500 price difference takes 27 years to pay back. Put your quotes into the <a href="../../tools/heat-pump-vs-furnace/">10-year calculator</a> to see the whole picture.</p>
+
+  </div>
+  
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+  <div class="prose" style="margin-bottom: 48px;">
+    <h2>Read next</h2>
+    <ul><li><a href="../../tools/heat-pump-vs-furnace/">Heat pump vs furnace, 10 years</a></li><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu across fuels</a></li><li><a href="../../guides/hspf2-afue-uef-explained/">HSPF2, AFUE and UEF explained</a></li></ul>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+        <span>HeatCostLab</span>
+      </a>
+      <p class="footer-about">Independent heating and appliance cost calculators for U.S. homes, built on EIA price data and NOAA climate normals. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../../tools/space-heater-cost/">Space heater cost per hour</a></li><li><a href="../../tools/heat-pump-vs-furnace/">Heat pump vs furnace</a></li><li><a href="../../tools/water-heater-cost/">Water heater cost</a></li><li><a href="../../tools/appliance-cost/">Appliance hourly cost</a></li><li><a href="../../tools/fuel-cost-per-mmbtu/">Cost per MMBtu</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../../states/">Rates by state</a></li>
+        <li><a href="../../methodology/">Method and sources</a></li>
+        <li><a href="../../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../../about/">About</a></li>
+        <li><a href="../../contact/">Contact</a></li>
+        <li><a href="../../privacy/">Privacy policy</a></li>
+        <li><a href="../../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HeatCostLab. Estimates, not quotes.</span>
+    <span>Data updated 2026-11-27 · Prices: U.S. EIA · Climate: NOAA</span>
+  </div>
+</footer>
+<script type="module" src="../../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method and data sources | HeatCostLab</title>
+<meta name="description" content="Every formula behind the calculators, the EIA and NOAA series they use, and the known limits of the estimates.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/methodology/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeatCostLab">
+<meta property="og:title" content="Method and data sources | HeatCostLab">
+<meta property="og:description" content="Every formula behind the calculators, the EIA and NOAA series they use, and the known limits of the estimates.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/methodology/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Method and data sources | HeatCostLab">
+<meta name="twitter:description" content="Every formula behind the calculators, the EIA and NOAA series they use, and the known limits of the estimates.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%23c4501c%22/%3E%3Cpath%20d%3D%22M16%206c3%205%206%207%206%2011a6%206%200%201%201-12%200c0-2%201-3.5%202.5-5%20.3%201.6%201%202.4%202%202.8C15.2%2012.2%2016%209.4%2016%206z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "HeatCostLab", "url": "https://saemi8007-ux.github.io/heatcostlab/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://saemi8007-ux.github.io/heatcostlab/"}, {"@type": "ListItem", "position": 2, "name": "Method and data sources"}]}</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../">
+      <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+      <span>HeatCostLab<small>heating cost lab</small></span>
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" data-nav aria-label="Main">
+      <a href="../tools/">Calculators</a><a href="../states/">States</a><a href="../guides/">Guides</a><a href="../methodology/" aria-current="page">Method</a><a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li aria-current="page">Method and data sources</li></ol></nav></div>
+
+<section class="page-head">
+  <div class="wrap wrap--narrow">
+    <h1>Method and data sources</h1>
+    <p class="page-head__lede">Every number on this site comes from one of the formulas below, applied to the data file described here. Nothing is proprietary and nothing is hidden.</p>
+    <p class="updated">Data updated 2026-11-27</p>
+  </div>
+</section>
+<div class="wrap wrap--narrow">
+  <div class="prose">
+    <h2>Data sources</h2>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th scope="col">Series</th><th scope="col">Publisher</th><th scope="col">Period used</th><th scope="col">Unit</th></tr></thead><tbody><tr><th scope="row">Residential electricity price by state</th><td>EIA, Electric Power Monthly, Table 5.6.B</td><td>September 2026 (released November 24, 2026)</td><td>cents/kWh</td></tr><tr><th scope="row">Residential natural gas price by state</th><td>EIA, Natural Gas Prices (annual)</td><td>2025</td><td>$/thousand cubic feet</td></tr><tr><th scope="row">Residential propane price by state</th><td>EIA, Heating Oil and Propane Update</td><td>11/23/26</td><td>$/gallon</td></tr><tr><th scope="row">Residential heating oil price by state</th><td>EIA, Heating Oil and Propane Update</td><td>11/23/26</td><td>$/gallon</td></tr><tr><th scope="row">Heating degree days by state</th><td>NOAA NCEI nClimDiv (via public export)</td><td>1991–2020 normal</td><td>°F-days, 65°F base</td></tr></tbody></table></div>
+    <p>The electricity figure is the year-to-date residential average, which smooths seasonal swings better than a single month. The latest month is shown alongside it on the state pages. Natural gas is converted from $/Mcf to $/therm using EIA's heat content of 1,036 Btu per cubic foot, so 1 Mcf = 10.36 therms.</p>
+    <p>Where EIA does not publish a state residential price for propane or heating oil, the national average is substituted and labeled as such. Alaska, Hawaii and the District of Columbia sit outside NOAA's contiguous-48 state series and their heating degree days are estimates.</p>
+
+    <h2>The heating model</h2>
+    <div class="formula">UA (Btu/h per °F) = floor area × envelope factor<br>
+annual delivered heat = HDD × 24 × UA × gain factor ÷ 1,000,000  (MMBtu)</div>
+    <p>Envelope factors: 0.30 for a tight, well-sealed house, 0.40 for an average existing home, 0.55 for a leaky one. The gain factor (default 0.6) accounts for internal gains, solar gains and setback — heat the heating system does not have to supply. Both are editable on the calculator page.</p>
+    <div class="formula">heat pump: kWh = MMBtu × 1,000,000 × (1 − backup) ÷ (3,412 × COP) + MMBtu × 1,000,000 × backup ÷ 3,412<br>
+gas: therms = MMBtu × 10 ÷ AFUE &nbsp;·&nbsp; propane: gal = Btu ÷ 91,500 ÷ AFUE &nbsp;·&nbsp; oil: gal = Btu ÷ 138,500 ÷ AFUE</div>
+    <p>Heat pump seasonal COP is HSPF2 ÷ 3.412. The backup share (default 10%) models resistance strips that run when the heat pump cannot keep up.</p>
+    <div class="formula">ten-year total = installed cost − rebate + Σ (fuel cost × 1.03^year + maintenance)</div>
+    <p>Fuel prices escalate 3% a year by default, which is roughly the long-run average for U.S. residential energy. Maintenance is $150–$250 a year depending on equipment.</p>
+
+    <h2>Water heating model</h2>
+    <div class="formula">hot water energy (Btu/yr) = gallons/day × 8.34 lb/gal × (set point − inlet) × 365<br>
+fuel used = energy ÷ (Btu per unit × UEF)</div>
+    <p>UEF already includes standby loss, so dividing by it accounts for a tank sitting idle. Install costs are national averages from 2026 contractor data.</p>
+
+    <h2>Cost per MMBtu</h2>
+    <div class="formula">$ per MMBtu = price per unit ÷ (Btu per unit × efficiency)</div>
+    <p>Constants used: 3,412 Btu per kWh, 100,000 Btu per therm, 91,500 Btu per gallon of propane, 138,500 Btu per gallon of heating oil. A heat pump's efficiency is expressed as COP × 100%.</p>
+
+    <h2>Emissions</h2>
+    <p>The heat pump calculator's CO₂ column uses 0.85 lb CO₂ per kWh (U.S. average generation), 11.7 lb per therm of gas, 12.7 lb per gallon of propane and 22.3 lb per gallon of heating oil. State grids differ widely — a heat pump in Washington or Illinois is cleaner than these figures imply.</p>
+
+    <h2>Known limits</h2>
+    <ul>
+      <li><strong>State averages are averages.</strong> Within a state, utility rates can differ by a factor of two. Enter your own rate.</li>
+      <li><strong>Degree days are not a load calculation.</strong> A Manual J calculation uses construction details, window area and orientation. The degree-day method is accurate to roughly ±20% for a typical house.</li>
+      <li><strong>Fixed charges are excluded.</strong> Monthly customer charges do not scale with use and would distort a per-unit comparison.</li>
+      <li><strong>Duct losses are excluded.</strong> In a house with leaky ducts in an attic, real fuel use can be 20–30% above these estimates — for the furnace and the heat pump alike.</li>
+      <li><strong>Equipment prices are national ranges.</strong> Local labor markets move them by thousands. Use your quotes.</li>
+    </ul>
+
+    <h2>Refresh schedule</h2>
+    <p>Electricity and gas prices are refreshed when EIA publishes new monthly data (roughly the third week of each month). Propane and heating oil are refreshed during the heating season, October through March. Climate normals change once a decade.</p>
+
+    <h2>Reporting a problem</h2>
+    <p>If a figure looks wrong, write to <a href="mailto:contact@heatcostlab.com">contact@heatcostlab.com</a> with the page and the number. Include your source if you have one.</p>
+  </div>
+  
+      <!-- AdSense slot (in-article). Set adsense.enabled=true in site.config.json to activate.
+           Keep 32px of space above/below so a unit never touches a button or a table. -->
+      <div class="ad-slot" data-ad-slot="in-article" aria-hidden="true"></div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="../" style="margin-bottom: 10px;">
+        <span class="brand__mark"><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 4c3.2 5.2 6.4 7.6 6.4 11.9a6.4 6.4 0 1 1-12.8 0c0-2.1 1.1-3.7 2.7-5.3.3 1.7 1 2.6 2.1 3C15.1 10.6 16 7.9 16 4z" fill="currentColor"/></svg></span>
+        <span>HeatCostLab</span>
+      </a>
+      <p class="footer-about">Independent heating and appliance cost calculators for U.S. homes, built on EIA price data and NOAA climate normals. No accounts, no stored data, no sponsored rankings.</p>
+    </div>
+    <div>
+      <h3>Calculators</h3>
+      <ul><li><a href="../tools/space-heater-cost/">Space heater cost per hour</a></li><li><a href="../tools/heat-pump-vs-furnace/">Heat pump vs furnace</a></li><li><a href="../tools/water-heater-cost/">Water heater cost</a></li><li><a href="../tools/appliance-cost/">Appliance hourly cost</a></li><li><a href="../tools/fuel-cost-per-mmbtu/">Cost per MMBtu</a></li></ul>
+    </div>
+    <div>
+      <h3>Data</h3>
+      <ul>
+        <li><a href="../states/">Rates by state</a></li>
+        <li><a href="../methodology/">Method and sources</a></li>
+        <li><a href="../guides/">Guides</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Site</h3>
+      <ul>
+        <li><a href="../about/">About</a></li>
+        <li><a href="../contact/">Contact</a></li>
+        <li><a href="../privacy/">Privacy policy</a></li>
+        <li><a href="../terms/">Terms of use</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 HeatCostLab. Estimates, not quotes.</span>
+    <span>Data updated 2026-11-27 · Prices: U.S. EIA · Climate: NOAA</span>
+  </div>
+</footer>
+<script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>
