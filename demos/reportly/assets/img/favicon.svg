@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Reportly">
+  <rect width="32" height="32" rx="8" fill="#1f5be0"/>
+  <path d="M8.5 22.6V11.9A1.5 1.5 0 0 1 10 10.4h7.3L22.4 14.5v8.1" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M11.2 19.6l2.7-2.9 2.2 1.9 3.5-4.4" fill="none" stroke="#d9f26b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

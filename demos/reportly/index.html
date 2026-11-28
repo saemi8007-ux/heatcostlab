@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reportly — White-label monthly SEO reports for freelancers, $29/mo</title>
+<meta name="description" content="Reportly turns Google Search Console into a branded PDF report for every client and emails it on the 1st. Ten clients for $29 a month — 85% less than AgencyAnalytics.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/heatcostlab/demos/reportly/">
+<meta name="theme-color" content="#0b1220">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reportly">
+<meta property="og:title" content="Monthly client reports, out the door on the 1st.">
+<meta property="og:description" content="White-label monthly SEO reports from Search Console. Ten clients for $29 a month. Try the live builder — no signup.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/heatcostlab/demos/reportly/">
+<meta property="og:image" content="https://saemi8007-ux.github.io/heatcostlab/demos/reportly/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monthly client reports, out the door on the 1st.">
+<meta name="twitter:description" content="White-label monthly SEO reports from Search Console. Ten clients for $29 a month. Try the live builder — no signup.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/heatcostlab/demos/reportly/assets/img/og-card.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Figtree-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/landing.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Reportly",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "description": "White-label monthly SEO reports built from Google Search Console and emailed to clients on a schedule.",
+  "url": "https://saemi8007-ux.github.io/heatcostlab/demos/reportly/",
+  "offers": [
+    { "@type": "Offer", "name": "Starter", "price": "19", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Freelancer", "price": "29", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Studio", "price": "49", "priceCurrency": "USD" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I have to hand over my clients' Google passwords?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. You invite a read-only service account address as a Viewer on the client's Search Console property. No passwords change hands, there is no OAuth consent screen, and access can be removed in one click." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which data sources does Reportly support?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Google Search Console today, with GA4 next. If a client cannot grant access, you can upload their Search Console CSV export and get the same PDF report." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the report actually white-label?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your logo, your brand color, your footer and your file name. Paid plans carry no Reportly badge." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I edit the commentary before the report is sent?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Write it in the builder, save the lines you repeat as snippets, and hold delivery for approval if you want to read it first." }
+    },
+    {
+      "@type": "Question",
+      "name": "How does billing work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Monthly or annual, in US dollars, through our merchant of record, which handles sales tax and VAT. Cancel any time; access runs to the end of the paid period." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html" aria-label="Reportly home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+        <rect width="30" height="30" rx="8" fill="#1f5be0"/>
+        <path d="M8 21.2V11.4A1.4 1.4 0 0 1 9.4 10h6.9L21 13.7v7.5" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round"/>
+        <path d="M10.6 18.4l2.5-2.7 2.1 1.8 3.3-4.2" fill="none" stroke="#d9f26b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Reportly</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#inside">The report</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+      <a href="demo/index.html">Live demo</a>
+    </nav>
+    <div class="nav__cta">
+      <a class="btn btn--ghost" href="demo/index.html">Try the demo</a>
+      <a class="btn btn--primary" href="#early">Get early access</a>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light"><span class="dot"></span>White-label reports for SEO freelancers</p>
+      <h1>Monthly client reports, <span class="mark">out the door</span> on the 1st.</h1>
+      <p class="hero__lede">Reportly reads each client's Search Console, lays it into a branded PDF, and emails it on schedule. <strong>$29 a month for ten clients</strong> — AgencyAnalytics charges $200 for the same ten.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary btn--lg" href="demo/index.html">
+          Open the live demo
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--quiet btn--lg" href="#pricing">See pricing</a>
+      </div>
+      <p class="hero__note">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.8l5 2v3.6c0 3-2.1 5.4-5 6.6-2.9-1.2-5-3.6-5-6.6V3.8l5-2z" stroke="currentColor" stroke-width="1.3"/><path d="M5.8 7.9l1.6 1.6 2.9-3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        No signup · Runs in your browser · Read-only Google access
+      </p>
+      <ul class="hero__facts">
+        <li><strong>10 min</strong><span>to the first client report</span></li>
+        <li><strong>1.5–4 hrs</strong><span>saved per report</span></li>
+        <li><strong>85%</strong><span>less than AgencyAnalytics</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__visual">
+      <div class="mock" aria-hidden="true">
+        <div class="mock__paper mock__paper--back"></div>
+        <div class="mock__paper">
+          <div class="mock__top">
+            <div class="mock__brand">
+              <span class="mock__logo">FD</span>
+              <div>
+                <strong>Fieldwork Digital</strong>
+                <span>Monthly SEO report</span>
+              </div>
+            </div>
+            <div class="mock__meta">
+              <b>Northgate Plumbing</b>
+              October 2026
+            </div>
+          </div>
+          <div class="mock__kpis">
+            <div class="mock__kpi"><span>Clicks</span><b>1,284</b><em class="up">+18.2%</em></div>
+            <div class="mock__kpi"><span>Impr.</span><b>31.4k</b><em class="up">+12.7%</em></div>
+            <div class="mock__kpi"><span>CTR</span><b>4.09%</b><em class="up">+0.31</em></div>
+            <div class="mock__kpi"><span>Position</span><b>9.8</b><em class="up">-1.4</em></div>
+          </div>
+          <div class="mock__chart">
+            <div class="mock__chart-head"><span>Clicks · last 6 months</span><i>Oct 2026</i></div>
+            <svg viewBox="0 0 320 86" width="100%" role="presentation">
+              <defs>
+                <linearGradient id="heroArea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1f5be0" stop-opacity="0.26"/>
+                  <stop offset="100%" stop-color="#1f5be0" stop-opacity="0.02"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#eef0f6" stroke-width="1">
+                <line x1="10" y1="20" x2="310" y2="20"/>
+                <line x1="10" y1="42" x2="310" y2="42"/>
+                <line x1="10" y1="64" x2="310" y2="64"/>
+                <line x1="10" y1="84" x2="310" y2="84"/>
+              </g>
+              <path d="M10 58 C 30 52, 50 56, 70 53.5 C 90 51, 110 49, 130 47 C 150 45, 170 52, 190 49 C 210 46, 230 40, 250 35 C 270 30, 292 24, 310 20 L 310 84 L 10 84 Z" fill="url(#heroArea)"/>
+              <path d="M10 58 C 30 52, 50 56, 70 53.5 C 90 51, 110 49, 130 47 C 150 45, 170 52, 190 49 C 210 46, 230 40, 250 35 C 270 30, 292 24, 310 20" fill="none" stroke="#1f5be0" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="310" cy="20" r="3.2" fill="#1f5be0" stroke="#fff" stroke-width="1.6"/>
+            </svg>
+            <div class="mock__x"><span>May</span><span>Jul</span><span>Sep</span><span>Oct</span></div>
+          </div>
+          <div class="mock__rows">
+            <div class="mock__row head"><span>Top query</span><span>Clicks</span><span>CTR</span><span>Pos.</span></div>
+            <div class="mock__row"><b>emergency plumber portland</b><span>218</span><span>6.4%</span><span>3.2</span></div>
+            <div class="mock__row"><b>water heater repair near me</b><span>164</span><span>5.1%</span><span>4.8</span></div>
+            <div class="mock__row"><b>drain cleaning cost</b><span>121</span><span>3.8%</span><span>6.1</span></div>
+          </div>
+          <div class="mock__foot"><span>Prepared by Fieldwork Digital</span><span>Northgate Plumbing · Confidential</span></div>
+        </div>
+        <div class="mock__badge">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.8" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.4L8 8.6l5.6-4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Delivered Nov 1 · 9:00
+        </div>
+        <div class="mock__chip"><i></i>PDF</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="anchor">
+  <div class="wrap anchor__inner">
+    <div class="anchor__price"><s>$200</s> <b>$29</b> <span>/ month · 10 clients</span></div>
+    <p class="anchor__copy">Same white-label PDF. $171 back in your pocket, every month.</p>
+    <a class="anchor__link" href="#compare">See the line-by-line comparison
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- ============ PAIN ============ -->
+<section class="section section--paper">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>The monthly loop</p>
+      <h2>Reporting is the part of the retainer nobody bills for.</h2>
+      <p>You did the work in week one. Then the month ends and you rebuild the same deck with new numbers — for every client, in every color, after hours.</p>
+    </div>
+    <div class="pain__grid">
+      <div class="pain__card">
+        <div class="pain__num">1.5–4<small>hours</small></div>
+        <h3>One report, one afternoon</h3>
+        <p>Pull the numbers, screenshot the charts, rewrite the same paragraph. AgencyAnalytics puts a client report at 1.5–4 hours of work; freelancers who track it say closer to four.</p>
+      </div>
+      <div class="pain__card">
+        <div class="pain__num">$139–812<small>/mo</small></div>
+        <h3>The tools cost more than the retainer</h3>
+        <p>At ten clients, the reporting tools that solve this charge $139 to $812 a month. And the summary at the top is still yours to write.</p>
+      </div>
+      <div class="pain__card">
+        <div class="pain__num">×10<small>paragraphs</small></div>
+        <h3>The same story, ten times</h3>
+        <p>“Organic traffic grew this month.” Ten clients, ten voices, ten slightly different ways to say it — all of them written after 9pm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LADDER ============ -->
+<section class="section section--white">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>The price ladder</p>
+      <h2>Ten clients. Four prices.</h2>
+      <p>Every one of these tools can produce a white-label PDF from Search Console. The difference is what they charge to do it at your size.</p>
+    </div>
+    <div class="ladder">
+      <div class="ladder__row">
+        <div class="ladder__name">AgencyAnalytics</div>
+        <div class="ladder__track"><div class="ladder__bar" style="width:100%">$20 per client</div></div>
+        <div class="ladder__cost">$200</div>
+      </div>
+      <div class="ladder__row">
+        <div class="ladder__name">Swydo</div>
+        <div class="ladder__track"><div class="ladder__bar" style="width:76%">per data source</div></div>
+        <div class="ladder__cost">$152</div>
+      </div>
+      <div class="ladder__row">
+        <div class="ladder__name">DashThis</div>
+        <div class="ladder__track"><div class="ladder__bar" style="width:70%">per dashboard</div></div>
+        <div class="ladder__cost">$139</div>
+      </div>
+      <div class="ladder__row ladder__row--us">
+        <div class="ladder__name"><b>Reportly</b></div>
+        <div class="ladder__track"><div class="ladder__bar" style="width:14.5%"><span class="mono-num">$29</span></div></div>
+        <div class="ladder__cost">$29</div>
+      </div>
+    </div>
+    <p class="ladder__note">Monthly cost for 10 client reports, annual billing where the vendor offers it. AgencyAnalytics is $250/mo billed monthly; DashThis is $164/mo. Prices from vendor pricing pages, November 2026 — check them before you switch.</p>
+    <div class="ladder__save">
+      <b>$171</b>
+      <span>saved every month, at ten clients — $2,052 a year.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW ============ -->
+<section class="section section--paper" id="how">
+  <div class="wrap">
+    <div class="section-head section-head--split">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>How it works</p>
+        <h2>Three steps, once.</h2>
+      </div>
+      <p>The first client takes ten minutes. Every client after that takes one line and a color you already chose.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <div class="step__top"><span class="step__num">1</span><span class="step__tag">Once per client</span></div>
+        <h3>Add one read-only email</h3>
+        <p>In Search Console, add the Reportly reader as a user on the property. Viewer access, nothing else. No passwords change hands, and no Google review process sits in the way.</p>
+        <div class="step__snippet">reportly-reader@reportly.app → <span>Viewer</span></div>
+      </article>
+      <article class="step">
+        <div class="step__top"><span class="step__num">2</span><span class="step__tag">Once, ever</span></div>
+        <h3>Set your brand</h3>
+        <p>Logo, agency name, one color, and the tone of your commentary. Every report after that inherits it — including the ones you add next quarter.</p>
+        <div class="step__swatches">
+          <i style="background:#1f5be0"></i>
+          <i style="background:#0f172a"></i>
+          <i style="background:#0b7a4b"></i>
+          <i style="background:#b25e09"></i>
+          <small>+ any hex</small>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step__top"><span class="step__num">3</span><span class="step__tag">Every month</span></div>
+        <h3>It goes out on the 1st</h3>
+        <p>At 9:00 in the client's timezone, the PDF is rendered and emailed — to you for approval, or straight to the client. You can edit the summary in two minutes first.</p>
+        <div class="step__mini"><span class="step__dot"></span><span>Nov 1 · 9:00 · <b>10 of 10</b> delivered</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSIDE ============ -->
+<section class="section section--white" id="inside">
+  <div class="wrap inside__grid">
+    <div>
+      <p class="eyebrow"><span class="dot"></span>Inside every report</p>
+      <h2 style="font-size:clamp(30px,3.6vw,46px);margin-top:14px">A report your client reads on their phone.</h2>
+      <p style="margin-top:18px;font-size:17.5px;color:var(--body);max-width:520px">One page of numbers they recognize, one paragraph they actually read, and your logo on top. No dashboard login, no tour, no “what am I looking at?”</p>
+      <ul class="inside__list">
+        <li class="inside__item">
+          <span class="inside__ico"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 14.5V9M7 14.5V5.5M11.5 14.5V7.5M16 14.5V3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <div><h3>Four KPIs with honest deltas</h3><p>Clicks, impressions, CTR and average position, each against last month — in the client's units, not yours.</p></div>
+        </li>
+        <li class="inside__item">
+          <span class="inside__ico"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 13.5l4.2-4.6 3.4 2.9L16 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 4H16v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><h3>Six-month trend, as flat SVG</h3><p>Sharp in print, sharp in Gmail previews, and it never renders as a broken image on the client's phone.</p></div>
+        </li>
+        <li class="inside__item">
+          <span class="inside__ico"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="2.2" y="3" width="13.6" height="12" rx="1.8" stroke="currentColor" stroke-width="1.5"/><path d="M2.2 6.6h13.6M6.4 6.6V15" stroke="currentColor" stroke-width="1.5"/></svg></span>
+          <div><h3>Top queries and pages</h3><p>The two lists clients always ask about, with clicks, CTR and position, sorted by what moved.</p></div>
+        </li>
+        <li class="inside__item">
+          <span class="inside__ico"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 3.5h12v8H8l-3.4 3v-3H3v-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <div><h3>Your commentary, in your voice</h3><p>Write it once per client per month. Keep the lines you repeat as snippets so March sounds like you, not like software.</p></div>
+        </li>
+        <li class="inside__item">
+          <span class="inside__ico"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 1.8l1.9 4 4.4.6-3.2 3.1.8 4.4L9 11.8l-3.9 2.1.8-4.4L2.7 6.4l4.4-.6L9 1.8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+          <div><h3>White-label, genuinely</h3><p>Your logo, your color, your footer, your file name. Paid plans carry no Reportly badge.</p></div>
+        </li>
+      </ul>
+      <div style="margin-top:30px"><a class="btn btn--primary" href="demo/index.html">Build one in the demo
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <div class="inside__shot">
+      <div class="inside__frame">
+        <img src="assets/img/report-sample.png" width="1230" height="2177" alt="A sample white-label monthly SEO report titled Northgate Plumbing, October 2026, showing clicks, impressions, CTR and average position with month-over-month changes, a six-month trend chart, and tables of top queries and pages." decoding="async">
+      </div>
+      <p class="inside__caption">The actual output, rendered from the sample plumbing data in the demo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMO ============ -->
+<section class="demo-band" id="demo">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light"><span class="dot"></span>Live builder</p>
+    <h2>Try it before you talk to us.</h2>
+    <p class="demo-band__lede">No account, no email form, no sales call. Three sample clients are loaded — change the name, pick a color, drop in a Search Console CSV, and watch the PDF update as you type.</p>
+    <div class="presets">
+      <a class="preset-card" href="demo/index.html?preset=plumbing">
+        <span class="preset-card__tag">Local service</span>
+        <h3>Northgate Plumbing</h3>
+        <p>Emergency-intent keywords, a service-page rewrite, and 38% more clicks from people with a burst pipe.</p>
+        <span class="preset-card__go">Open this report
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="preset-card" href="demo/index.html?preset=dental">
+        <span class="preset-card__tag">Healthcare</span>
+        <h3>Brightwater Dental</h3>
+        <p>A new location page doing the heavy lifting for “dentist near me” and six other local queries.</p>
+        <span class="preset-card__go">Open this report
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="preset-card" href="demo/index.html?preset=saas">
+        <span class="preset-card__tag">B2B SaaS</span>
+        <h3>Loopfeed</h3>
+        <p>Comparison pages that finally rank, and a CTR that jumped when the meta descriptions were rewritten.</p>
+        <span class="preset-card__go">Open this report
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+    <div class="demo-band__cta">
+      <a class="btn btn--lime btn--lg" href="demo/index.html">Open the report builder
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <span class="demo-band__meta">Works offline · Nothing is uploaded to a server</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section section--white" id="pricing">
+  <div class="wrap">
+    <div class="pricing__head">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow"><span class="dot"></span>Pricing</p>
+        <h2 style="font-size:clamp(30px,3.6vw,46px)">Priced per client, not per report.</h2>
+        <p>One flat fee covers every client you have room for, every report, every month.</p>
+      </div>
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" id="billMonthly" aria-pressed="true">Monthly</button>
+        <button type="button" id="billAnnual" aria-pressed="false">Annual <em>2 months free</em></button>
+      </div>
+    </div>
+
+    <div class="tiers">
+      <article class="tier">
+        <p class="tier__name">Starter</p>
+        <div class="tier__price"><b data-price="19" data-annual="16" data-annual-total="190">$19</b><span>/month</span></div>
+        <p class="tier__per" data-per>Billed monthly. Cancel any time.</p>
+        <p class="tier__desc">For the first two or three retainers, when the reporting still feels manageable.</p>
+        <ul class="tier__list">
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>3 client reports</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited reports per client</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>White-label PDF</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Search Console CSV import</li>
+          <li class="is-muted"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Scheduled auto-delivery</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="#early">Start with 3 clients</a>
+      </article>
+
+      <article class="tier tier--featured">
+        <span class="tier__flag">Most freelancers</span>
+        <p class="tier__name">Freelancer</p>
+        <div class="tier__price"><b data-price="29" data-annual="24" data-annual-total="290">$29</b><span>/month</span></div>
+        <p class="tier__per" data-per>Billed monthly. Cancel any time.</p>
+        <p class="tier__desc">The full pipeline: reports go out on the 1st without you opening a tab.</p>
+        <ul class="tier__list">
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>10 client reports</strong></li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Scheduled delivery to clients</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commentary snippets</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Six months of report history</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Starter</li>
+        </ul>
+        <a class="btn btn--primary btn--block" href="#early">Get early access</a>
+      </article>
+
+      <article class="tier">
+        <p class="tier__name">Studio</p>
+        <div class="tier__price"><b data-price="49" data-annual="41" data-annual-total="490">$49</b><span>/month</span></div>
+        <p class="tier__per" data-per>Billed monthly. Cancel any time.</p>
+        <p class="tier__desc">For a small agency with a full roster and a designer who cares about the footer.</p>
+        <ul class="tier__list">
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>30 client reports</strong></li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom footer and legal notes</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Per-client delivery schedules</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Three brand themes</li>
+          <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Onboarding call</li>
+        </ul>
+        <a class="btn btn--ghost btn--block" href="#early">Talk to us</a>
+      </article>
+    </div>
+    <p class="pricing__foot">Prices in US dollars, excluding tax where applicable. Payment and sales tax are handled by our merchant of record. The first 50 accounts keep this price for as long as they stay subscribed. Need more than 30 clients? <a href="#early" style="text-decoration:underline">Ask about per-client pricing.</a></p>
+  </div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section class="section section--paper" id="compare">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>Side by side</p>
+      <h2>What ten clients actually cost.</h2>
+      <p>Reportly is not a dashboard, and that is the point. It does one job: the PDF your client opens on the 2nd.</p>
+    </div>
+    <p class="table-hint">Swipe the table sideways to see every column.</p>
+    <div class="table-scroll">
+      <table class="compare">
+        <caption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Comparison of reporting tools for ten clients</caption>
+        <thead>
+          <tr>
+            <th scope="col">&nbsp;</th>
+            <th scope="col" class="us">Reportly</th>
+            <th scope="col">AgencyAnalytics</th>
+            <th scope="col">DashThis</th>
+            <th scope="col">Swydo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Monthly cost, 10 clients</th>
+            <td class="us">$29</td>
+            <td>$200<span class="dim"> ($250 monthly)</span></td>
+            <td>$139<span class="dim"> ($164 monthly)</span></td>
+            <td>$152</td>
+          </tr>
+          <tr>
+            <th scope="row">How you are charged</th>
+            <td class="us">Flat, by client count</td>
+            <td>Per client ($20–25)</td>
+            <td>Per dashboard</td>
+            <td>Per data source</td>
+          </tr>
+          <tr>
+            <th scope="row">White-label PDF</th>
+            <td class="us"><span class="yes">Yes</span></td>
+            <td><span class="yes">Yes</span></td>
+            <td><span class="yes">Yes</span></td>
+            <td><span class="yes">Yes</span></td>
+          </tr>
+          <tr>
+            <th scope="row">A dashboard to learn</th>
+            <td class="us"><span class="yes">No</span></td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">Setup for each new client</th>
+            <td class="us">One read-only email</td>
+            <td>Connect sources, build a report</td>
+            <td>Connect sources, build a dashboard</td>
+            <td>Connect sources, build a dashboard</td>
+          </tr>
+          <tr>
+            <th scope="row">Built for</th>
+            <td class="us">Freelancers who send PDFs</td>
+            <td>Agencies who sell dashboards</td>
+            <td>Agencies who sell dashboards</td>
+            <td>Agencies who sell dashboards</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare__note">Competitor prices and plan structure from each vendor's public pricing page, checked November 2026; annual billing where offered. Features vary by plan — check with the vendor before switching. Reportly figures are the Freelancer plan at $29/month.</p>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--white" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span class="dot"></span>Questions</p>
+      <h2>The things freelancers ask first.</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Do I have to hand over my clients' Google passwords?</summary>
+        <p>No. You add a read-only address as a Viewer on the client's Search Console property. No password changes hands, there is no OAuth consent screen to get verified, and you can remove the access in one click. If a client will not grant access at all, upload their CSV export instead — the report is the same.</p>
+      </details>
+      <details>
+        <summary>Which data sources do you support?</summary>
+        <p>Google Search Console today, with GA4 next. Organic search is where most SEO retainers are judged, so it gets the full report: clicks, impressions, CTR, average position, top queries and top pages. CSV import covers any client who cannot grant access, including historical months you already exported.</p>
+      </details>
+      <details>
+        <summary>Is the report actually white-label?</summary>
+        <p>Your logo, your brand color, your footer, your file name. Paid plans carry no Reportly badge anywhere in the PDF, the email, or the file properties. Clients see your agency and your contact address.</p>
+      </details>
+      <details>
+        <summary>Can I edit the commentary before it sends?</summary>
+        <p>Yes. Write it in the builder, save the lines you reuse as snippets, and set delivery to hold for approval if you want to read it first. The rest of the report is generated; the two paragraphs that sound like a person are yours.</p>
+      </details>
+      <details>
+        <summary>What happens when a client's connection breaks?</summary>
+        <p>You get an email 48 hours before the send date if a property stops returning data, so you can fix it before the client notices. If you choose to send anyway, the report ships with the last complete month and a line explaining the gap.</p>
+      </details>
+      <details>
+        <summary>How does billing work?</summary>
+        <p>Monthly or annual, in US dollars, through our merchant of record, which handles sales tax and VAT for you. Cancel any time from your account; access runs to the end of the period you paid for. Annual plans are two months cheaper.</p>
+      </details>
+      <details>
+        <summary>Is there a plan for more than 30 clients?</summary>
+        <p>Studio covers 30. Above that we price per client rather than per tier — email <a href="mailto:hello@reportly.app">hello@reportly.app</a> with your roster size and we will send a number the same day.</p>
+      </details>
+      <details>
+        <summary>Where does my data live?</summary>
+        <p>The source data stays in Google; Reportly keeps the rendered report snapshots so you can re-download or re-send them later. Delete a client and their snapshots go with them. The privacy policy lists every subprocessor and the retention period.</p>
+      </details>
+      <details>
+        <summary>Do the reports work in languages other than English?</summary>
+        <p>English today. Spanish and Portuguese are the next two, and every label in the builder is translatable. If your clients need another language, tell us in the early-access form — it moves the order.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EARLY ACCESS ============ -->
+<section class="early" id="early">
+  <div class="wrap early__grid">
+    <div>
+      <p class="eyebrow eyebrow--light"><span class="dot"></span>Early access</p>
+      <h2>Start with the next 1st.</h2>
+      <p class="early__lede">The first cohort is 50 accounts. You get the builder, the PDF pipeline, and a direct line to the person writing it.</p>
+      <ul class="early__points">
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Founding price locked while you stay subscribed</li>
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free white-glove setup for your first three clients</li>
+        <li><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.4l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No card until your first report is sent</li>
+      </ul>
+    </div>
+    <div class="early__form">
+      <h3>Request early access</h3>
+      <p class="hint">One email when your workspace is ready. Nothing else.</p>
+      <form id="waitlistForm" novalidate>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" placeholder="you@youragency.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="clients">Clients you report on</label>
+          <select id="clients" name="clients">
+            <option value="1-3">1–3</option>
+            <option value="4-10" selected>4–10</option>
+            <option value="11-30">11–30</option>
+            <option value="30+">More than 30</option>
+          </select>
+        </div>
+        <button class="btn btn--lime btn--block btn--lg" type="submit">Request early access</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="early__fine">By submitting you agree to the <a href="privacy.html" style="text-decoration:underline">privacy policy</a>. We use the address to contact you about Reportly and nothing else.</p>
+      </form>
+      <p class="early__alt">Rather see it first? <a href="demo/index.html">Open the demo — no account needed.</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand-col">
+        <a class="footer__brand" href="index.html">
+          <svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+            <rect width="30" height="30" rx="8" fill="#1f5be0"/>
+            <path d="M8 21.2V11.4A1.4 1.4 0 0 1 9.4 10h6.9L21 13.7v7.5" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M10.6 18.4l2.5-2.7 2.1 1.8 3.3-4.2" fill="none" stroke="#d9f26b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Reportly
+        </a>
+        <p class="footer__tag">Monthly SEO reports that build, brand and send themselves. Built for freelancers who would rather do the work than describe it.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="demo/index.html">Live demo</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#compare">Compare</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="mailto:hello@reportly.app">hello@reportly.app</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 Reportly. Prices and competitor details checked November 2026.</span>
+      <span>Made for the people who write the report at 11pm.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/landing.js" defer></script>
+</body>
+</html>
